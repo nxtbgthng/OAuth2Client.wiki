@@ -14,7 +14,7 @@ More details are explained in [NXOauth2Constants.h:81](https://github.com/nxtbgt
 
 Baiscally it boils down to:
 
-- `NXOAuth2TrustModeSystem` trusts any certificate chain that iOS/OS X trusts (i.e. no security warning when opening the site in Safari). 
+- `NXOAuth2TrustModeSystem` trusts any certificate chain that iOS/OS X trusts (i.e. no security warning when opening the site in Safari). The default if you do not do anything, just like `NSURLConnection`.
 - `NXOAuth2TrustModeAnyCertificate` trusts __any__ certificate presented by the server and does not do any trust checking. This is useful for debugging (e.g. using [Charles](http://www.charlesproxy.com) and _should absolutely not be used in production code_, as it will make you connections untrustworthy and make using SSL quite pointless.
 - `NXOAuth2TrustModeSpecificCertificate` trusts only certificates you provide beforehand and therefor implements certificate pinning.
 
