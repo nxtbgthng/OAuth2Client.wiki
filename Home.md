@@ -6,6 +6,6 @@ Welcome to the OAuth2Client wiki!
 
 ## Examples
 
-- [App.net](https://github.com/nxtbgthng/OAuth2Client/wiki/Example-App-net)
+- [App.net](https://github.com/nxtbgthng/OAuth2Client/wiki/Example:-App.net)
 - [Instagram](https://github.com/nxtbgthng/OAuth2Client/wiki/Example-Instagram)
 - [Foursquare](https://github.com/nxtbgthng/OAuth2Client/wiki/Example-Foursquare)
